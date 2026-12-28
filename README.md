@@ -70,9 +70,7 @@ To start my career as a Data Analyst and use my analytical and technical skills 
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sandhya-redekar04&show_icons=true&theme=tokyonight)
 
-## 🔥 GitHub Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=sandhya-redekar04&theme=tokyonight)
 
 ## 🔥 GitHub Contribution Streak
 
