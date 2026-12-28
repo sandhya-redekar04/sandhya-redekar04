@@ -76,12 +76,13 @@ To start my career as a Data Analyst and use my analytical and technical skills 
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=sandhya-redekar04&theme=tokyonight)
 
-⭐ Thank you for visiting my profile!
 
 
 
 ## 💻 Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sandhya-redekar04&layout=compact&theme=tokyonight)
+
+
 
 ⭐ Thank you for visiting my profile!
